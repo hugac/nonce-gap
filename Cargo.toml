@@ -1,0 +1,12 @@
+[package]
+name = "nonce-gap"
+version = "0.1.0"
+edition = "2021"
+authors = ["Hannah Sutton"]
+license = "MIT"
+
+[lib]
+name = "nonce_tracker"
+path = "src/lib.rs"
+
+[dependencies]
